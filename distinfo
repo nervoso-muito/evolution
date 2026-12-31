@@ -1,0 +1,6 @@
+$NetBSD: distinfo,v 1.90 2022/11/09 13:00:58 wiz Exp $
+
+BLAKE2s (evolution-3.56.2.tar.xz) = 5d0762e6fbd0662e708c97905e6f58f0ea7fc6effc1902e00a9dee0a0e73f43c
+SHA512 (evolution-3.56.2.tar.xz) = ccfd0c4d8edd5efe2f94bac47459fb9b9b3020f8b1d3bb71057c5600f8ec764b18cd0bb451a37d5ee0e0f68e48873478e8714e919beeab8609754cc9d25dcdef
+Size (evolution-3.56.2.tar.xz) = 13784172 bytes
+SHA1 (patch-src_mail_message-list.c) = 6391ec9091e812966c5a853dff4f4a6022e7c8d4
